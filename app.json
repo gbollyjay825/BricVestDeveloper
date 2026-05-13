@@ -1,11 +1,11 @@
 {
   "expo": {
     "name": "BricVest Developer",
-    "slug": "bricvest-developer",
+    "slug": "briv-vest-developer",
     "version": "2.1.4",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "scheme": "bricvestdev",
     "ios": {
       "supportsTablet": false,
@@ -22,7 +22,24 @@
     },
     "plugins": [
       "expo-router",
-      "expo-font"
-    ]
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "985a8746-a4b5-4590-abd9-6952916b453e"
+      }
+    },
+    "owner": "gbo825"
   }
 }
